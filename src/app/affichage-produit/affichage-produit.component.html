@@ -1,0 +1,23 @@
+<div class="container py-4 position-relative">
+
+  <!-- ✅ Détails produit (card améliorée) -->
+  <div class="produit-card">
+    <h3 class="produit-title">{{ produit.nomProduit }}</h3>
+    <div class="produit-info">
+      <p>💰 <strong>Prix :</strong> {{ produit.prixParMetreCarre }} DT</p>
+      <p>🎨 <strong>Couleur :</strong> {{ produit.couleur }}</p>
+      <p>📦 <strong>Stock :</strong> {{ produit.quantiteEnStock }}</p>
+      <p>🗓️ <strong>Date lancement :</strong> {{ produit.dateLancement | date:'dd/MM/yyyy' }}</p>
+    </div>
+    <p class="produit-description">{{ produit.description }}</p>
+    <button class="btn-retour" routerLink="/produits">⬅ Retour</button>
+  </div>
+
+  <!-- ✅ Viewer 3D centré -->
+  <div style="display: flex; justify-content: center; margin-top: 10px;">
+    <div style="width: -100px; height: 600px;">
+      <app-produit3d-viewer [modelPath]="'http://localhost:8093/marbres/' + produit.urlImage"></app-produit3d-viewer>
+    </div>
+  </div>
+
+</div>

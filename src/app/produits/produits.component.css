@@ -1,0 +1,91 @@
+/* Applique le dégradé à tout le body */
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #aea398 0%, #3f2727 100%);
+  min-height: 100vh;
+  font-family: inherit; /* Conserve la police par défaut */
+}
+
+.container {
+  padding: 20px;
+  background: transparent; /* Rend le conteneur transparent */
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+ background: linear-gradient(135deg, #b5c4d2 0%, #f8f9fa 100%);
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(129, 3, 3, 0.15);
+}
+
+/* Le reste de votre CSS existant */
+.model-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.model-container div {
+  width: 100%;
+  height: 240px;
+}
+
+.no-model {
+  color: #999;
+  font-size: 0.9rem;
+}
+
+.product-info {
+  margin-top: 15px;
+  margin-bottom: 5px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+
+.product-name {
+  font-size: 1.2rem;
+  font-style: italic;
+}
+
+.product-description {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #333;
+  white-space: pre-wrap;
+  margin-bottom: 1rem;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 0.5rem;
+}
+
+/* Amélioration de la barre de filtres */
+.bg-light {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+  backdrop-filter: blur(10px);
+}
+
+/* Amélioration des contrastes pour une meilleure lisibilité */
+.card-title, .card-text {
+  color: #2c3e50;
+}
+
+.text-muted {
+  color: #546e7a !important;
+}

@@ -1,0 +1,69 @@
+<div class="container mt-4">
+  <h2>Liste des Commandes</h2>
+
+  <table class="table table-bordered table-striped">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Quantité</th>
+        <th>Prixntotal (en DT)</th>
+        <th>Date commande</th>
+        <th>Statut</th>
+        <th>Client</th>
+        <th>Produits commandés</th>
+        <th>Actions</th> <!-- Ajout de la colonne Actions -->
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let cmd of commandes">
+        <td>{{ cmd.idCommande }}</td>
+        <td>{{ cmd.quantite }}</td>
+        <td>{{ cmd.prixTotal }}</td>
+        <td>{{ cmd.dateCommande | date:'dd/MM/yyyy' }}</td>
+        
+        <td>
+          <span [ngClass]="cmd.statut?.toLowerCase() === 'en cours' ? 'statut-encours' : 'statut-autre'">
+            {{ cmd.statut }}
+            <i *ngIf="cmd.statut?.toLowerCase() === 'en cours'" 
+               class="fa fa-spinner fa-spin" 
+               style="font-size:16px; margin-left:5px;">
+            </i>
+          </span>
+        </td>
+
+        <td>{{ cmd.client?.nom }} {{ cmd.client?.prenom }}</td>
+        
+        <td>
+          <ul>
+            <li *ngFor="let cp of cmd.produitsCommandes">
+              {{ cp.produit.nomProduit }} - Quantité: {{ cp.quantite }}
+            </li>
+          </ul>
+        </td>
+
+        <!-- Colonne Actions -->
+        <td>
+          <!-- Boutons seulement pour "EN COURS" -->
+          <div *ngIf="cmd.statut?.toLowerCase() === 'en cours'">
+            <button class="btn btn-success btn-sm me-1" 
+                    title="Valider"
+                    (click)="changerStatut(cmd, 'valider')"> <!-- ⬅️ CORRIGÉ ICI -->
+              <i class="fa fa-check"></i> Valider
+            </button>
+
+            <button class="btn btn-danger btn-sm" 
+                    title="Refuser"
+                    (click)="changerStatut(cmd, 'refuser')">
+              <i class="fa fa-times"></i> Refuser
+            </button>
+          </div>
+
+          <!-- Message pour les autres statuts -->
+          <span *ngIf="cmd.statut?.toLowerCase() !== 'en cours'" class="text-muted">
+            Traitement terminé
+          </span>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

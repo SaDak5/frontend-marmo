@@ -1,0 +1,29 @@
+<div class="container mt-5" style="max-width: 600px;">
+  <h2 class="text-center mb-4">Modifier une Categorie</h2>
+
+  <div class="border border-primary rounded p-4 bg-light shadow-sm">
+    <form class="row g-3">
+      <!-- Colonne gauche -->
+      <div class="col-12">
+        <div class="mb-2">
+          <label for="idCategorie" class="form-label">ID Categorie</label>
+          <input readonly type="number" [(ngModel)]="currentCategorie.idCategorie" name="idCategorie" id="idCategorie" class="form-control form-control-sm">
+        </div>
+
+        <div class="mb-2">
+          <label for="nomCategorie" class="form-label">Nom Categorie</label>
+          <input type="text" [(ngModel)]="currentCategorie.nomCategorie" name="nomCategorie" id="nomCategorie" class="form-control form-control-sm">
+        </div>
+
+        <div class="mb-2">
+          <label for="description" class="form-label">Description</label>
+          <input type="text" [(ngModel)]="currentCategorie.description" name="description" id="description" class="form-control form-control-sm">
+        </div>
+      </div>
+
+      <div class="col-12 text-center mt-3">
+        <button type="submit" (click)="updateCategorie()" class="btn btn-primary btn-sm px-4">Modifier</button>
+      </div>
+    </form>
+  </div>
+</div>

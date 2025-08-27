@@ -1,0 +1,30 @@
+<div class="container">
+  <div class="card shadow mb-4">
+    <div class="card-body">
+      <table class="table table-striped">
+        <tr>
+          <th>ID</th>
+          <th>Nom</th>
+          <th>Description</th>
+          <th>Actions</th>
+        </tr>
+        @for (categorie of categories; track categorie.idCategorie) {
+        <tr>
+          <td>{{ categorie.idCategorie }}</td>
+          <td>{{ categorie.nomCategorie }}</td>
+          <td>{{ categorie.description }}</td>
+          <td>
+            <a class="btn btn-danger" (click)="supprimerCategorie(categorie)">Supprimer</a>
+            <a class="btn btn-success" [routerLink]="['/updateCategorie', categorie.idCategorie]">Modifier</a>
+          </td>
+        </tr>
+        }
+        @empty {
+        <tr>
+          <td colspan="4" class="text-center">Aucune catégorie trouvée</td>
+        </tr>
+        }
+      </table>
+    </div>
+  </div>
+</div>

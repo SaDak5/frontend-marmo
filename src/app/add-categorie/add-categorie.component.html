@@ -1,0 +1,39 @@
+<div class="container mt-4">
+  <div class="card shadow" style="max-width: 700px; margin: 0 auto;">
+    <div class="card-header bg-primary text-white">
+      <h4 class="mb-0">Ajouter une Catégorie</h4>
+    </div>
+    <div class="card-body">
+      <form (ngSubmit)="addCategorie()">
+        <div class="row g-3">
+          <!-- ID Categorie (hidden) -->
+          <input type="hidden" [(ngModel)]="newCategorie.idCategorie" name="idCategorie">
+
+          <!-- Nom -->
+          <div class="col-md-6">
+            <label class="form-label">Nom Catégorie</label>
+            <input type="text" [(ngModel)]="newCategorie.nomCategorie" name="nomCategorie"
+              class="form-control form-control-sm" required>
+          </div>
+
+          <!-- Description -->
+          <div class="col-md-12">
+            <label class="form-label">Description</label>
+            <textarea [(ngModel)]="newCategorie.description" name="description"
+              class="form-control form-control-sm" rows="3" required></textarea>
+          </div>
+
+          <!-- Bouton Ajouter -->
+          <div class="col-12 text-center mt-2">
+            <button type="submit" class="btn btn-success btn-sm px-4">
+              <i class="bi bi-plus-circle"></i> Ajouter
+            </button>
+            <div class="mt-2">
+              <h6 class="text-success">{{message}}</h6>
+            </div>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>

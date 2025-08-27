@@ -1,0 +1,70 @@
+.home-container {
+  display: flex;
+  flex-direction: column; /* empile les images */
+  align-items: center;
+  text-align: center;
+  background-color: #f8f8f8;
+  gap: 20px; /* espace entre les images */
+}
+
+/* Pour placer l'image de gauche sur toute la largeur de la fenêtre */
+.image-wrapper.left {
+  align-self: flex-start;
+  width: 50vw; /* moitié gauche de l'écran */
+}
+
+.image-wrapper {
+  position: relative;
+  width: 100vw; /* pleine largeur */
+  margin: 0;
+  padding: 0;
+}
+
+.home-image {
+  width: 100%;
+  height: 620px;
+  object-fit: cover;
+  object-position: center bottom;
+  border-radius: 0;
+}
+
+.welcome-text {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgb(0, 0, 0);
+  font-size: 2rem;
+  font-weight: bold;
+  padding: 12px 20px;
+  border-radius: 8px;
+  max-width: 90%;
+  margin: 0;
+  z-index: 2;
+}
+
+.welcome-text span {
+  color: #b88a60;
+}
+
+.overlay-text {
+  position: absolute;
+  bottom: 420px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  background: rgba(62, 62, 62, 0.5);
+  padding: 12px 20px;
+  border-radius: 8px;
+}
+
+.overlay-text a {
+  color: #fbdd34;
+  text-decoration: none;
+}
+
+.overlay-text a:hover {
+  text-decoration: underline;
+}

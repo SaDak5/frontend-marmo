@@ -1,0 +1,72 @@
+<div class="container mt-5">
+  <h2 class="text-center mb-4">Modifier un Produit</h2>
+
+  <!-- Conteneur avec bordure bleue -->
+  <div class="border border-primary rounded p-4 bg-light shadow-sm">
+    <form class="row g-3">
+      <!-- Colonne gauche -->
+      <div class="col-md-6">
+        <div class="mb-2">
+          <label for="idProduit" class="form-label">ID Produit</label>
+          <input readonly type="number" [(ngModel)]="currentProduit.idProduit" name="idProduit" id="idProduit" class="form-control form-control-sm w-75">
+        </div>
+
+        <div class="mb-2">
+          <label for="nomProduit" class="form-label">Nom Produit</label>
+          <input type="text" [(ngModel)]="currentProduit.nomProduit" name="nomProduit" id="nomProduit" class="form-control form-control-sm w-75">
+        </div>
+
+        <div class="mb-2">
+          <label for="couleur" class="form-label">Couleur</label>
+          <input type="text" [(ngModel)]="currentProduit.couleur" name="couleur" id="couleur" class="form-control form-control-sm w-75">
+        </div>
+
+        <div class="mb-2">
+          <label for="prixParMetreCarre" class="form-label">Prix/m²</label>
+          <input type="number" [(ngModel)]="currentProduit.prixParMetreCarre" name="prixParMetreCarre" id="prixParMetreCarre" class="form-control form-control-sm w-75">
+        </div>
+
+         <div class="mb-2">
+          <label for="idCategorie" class="form-label">Catégorie</label>
+          <select class="form-select form-select-sm w-75" [(ngModel)]="updatedCatId" name="idCategorie" id="idCategorie">
+            <option *ngFor="let cat of categories" [value]="cat.idCategorie">
+              {{ cat.nomCategorie }}
+            </option>
+          </select>
+        </div> 
+      </div>
+
+      <!-- Colonne droite -->
+      <div class="col-md-6">
+        <div class="mb-2">
+          <label for="quantiteEnStock" class="form-label">Quantité en stock</label>
+          <input type="number" [(ngModel)]="currentProduit.quantiteEnStock" name="quantiteEnStock" id="quantiteEnStock" class="form-control form-control-sm w-75">
+        </div>
+
+        <div class="mb-2">
+          <label for="description" class="form-label">Description</label>
+          <textarea [(ngModel)]="currentProduit.description" name="description" id="description" class="form-control form-control-sm w-75" rows="2"></textarea>
+        </div>
+
+        <div class="mb-2">
+          <label for="dateLancement" class="form-label">Date lancement</label>
+          <input type="date"
+            [ngModel]="currentProduit.dateLancement | date: 'yyyy-MM-dd'"
+            (ngModelChange)="currentProduit.dateLancement = $event"
+            name="dateLancement" id="dateLancement"
+            class="form-control form-control-sm w-75">
+        </div>
+
+        <div class="mb-2">
+          <label for="urlImage" class="form-label">URL de l'image</label>
+          <input type="text" [(ngModel)]="currentProduit.urlImage" name="urlImage" id="urlImage" class="form-control form-control-sm w-75">
+        </div>
+      </div>
+
+      <!-- Bouton centré -->
+      <div class="col-12 text-center mt-3">
+        <button type="submit" (click)="updateProduit()" class="btn btn-primary btn-sm px-4">Modifier</button>
+      </div>
+    </form>
+  </div>
+</div>

@@ -1,0 +1,626 @@
+{
+  "accessors": [
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 3040,
+      "max": [
+        1.5154201984405518,
+        0.9982383251190186,
+        0.45057445764541626
+      ],
+      "min": [
+        -1.5154203176498413,
+        -0.9982383251190186,
+        -0.41227564215660095
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 36480,
+      "componentType": 5126,
+      "count": 3040,
+      "max": [
+        0.9999966621398926,
+        1.0,
+        1.0
+      ],
+      "min": [
+        -0.9999966621398926,
+        -1.0,
+        -1.0
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 3040,
+      "max": [
+        1.0,
+        0.9999996423721313,
+        0.9999919533729553,
+        1.0
+      ],
+      "min": [
+        -0.9997091889381409,
+        -0.9998967051506042,
+        -0.9999986290931702,
+        -1.0
+      ],
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 3040,
+      "max": [
+        0.9985233545303345,
+        0.9941862225532532
+      ],
+      "min": [
+        0.0014765994856134057,
+        0.0014765994856134057
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 24320,
+      "componentType": 5126,
+      "count": 3040,
+      "max": [
+        0.9985233545303345,
+        0.9941862225532532
+      ],
+      "min": [
+        0.0014765994856134057,
+        0.0014765994856134057
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 48640,
+      "componentType": 5126,
+      "count": 3040,
+      "max": [
+        0.9985233545303345,
+        0.9941862225532532
+      ],
+      "min": [
+        0.0014765994856134057,
+        0.0014765994856134057
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "componentType": 5125,
+      "count": 16950,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 72960,
+      "componentType": 5126,
+      "count": 1751,
+      "max": [
+        1.0767968893051147,
+        -0.008712081238627434,
+        0.2282860428094864
+      ],
+      "min": [
+        -1.0770533084869385,
+        -1.4736628532409668,
+        1.8477439880371094e-06
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 93972,
+      "componentType": 5126,
+      "count": 1751,
+      "max": [
+        1.0,
+        0.9999992251396179,
+        0.9999992251396179
+      ],
+      "min": [
+        -1.0,
+        -0.9999992251396179,
+        -0.9995560646057129
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 3,
+      "byteOffset": 48640,
+      "componentType": 5126,
+      "count": 1751,
+      "max": [
+        0.9994611740112305,
+        0.9891160726547241,
+        0.9970709681510925,
+        1.0
+      ],
+      "min": [
+        -0.9999892115592957,
+        -0.9993856549263,
+        -0.9969144463539124,
+        1.0
+      ],
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 72960,
+      "componentType": 5126,
+      "count": 1751,
+      "max": [
+        0.8738299608230591,
+        0.9965135455131531
+      ],
+      "min": [
+        0.004150412976741791,
+        0.004899613093584776
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 86968,
+      "componentType": 5126,
+      "count": 1751,
+      "max": [
+        0.8738299608230591,
+        0.9965135455131531
+      ],
+      "min": [
+        0.004150412976741791,
+        0.004899613093584776
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 100976,
+      "componentType": 5126,
+      "count": 1751,
+      "max": [
+        0.8738299608230591,
+        0.9965135455131531
+      ],
+      "min": [
+        0.004150412976741791,
+        0.004899613093584776
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 67800,
+      "componentType": 5125,
+      "count": 9678,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 114984,
+      "componentType": 5126,
+      "count": 16284,
+      "max": [
+        2.4126758575439453,
+        0.4400804936885834,
+        0.542650043964386
+      ],
+      "min": [
+        -0.9124301671981812,
+        -0.5029305219650269,
+        -0.36455172300338745
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 310392,
+      "componentType": 5126,
+      "count": 16284,
+      "max": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "min": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 114984,
+      "componentType": 5126,
+      "count": 16284,
+      "max": [
+        0.9995260834693909,
+        0.9996277093887329
+      ],
+      "min": [
+        0.00965869426727295,
+        0.0009434055536985397
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 245256,
+      "componentType": 5126,
+      "count": 16284,
+      "max": [
+        0.9995260834693909,
+        0.9996277093887329
+      ],
+      "min": [
+        0.00965869426727295,
+        0.0009434055536985397
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 375528,
+      "componentType": 5126,
+      "count": 16284,
+      "max": [
+        0.9995260834693909,
+        0.9996277093887329
+      ],
+      "min": [
+        0.00965869426727295,
+        0.0009434055536985397
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 106512,
+      "componentType": 5125,
+      "count": 74220,
+      "type": "SCALAR"
+    }
+  ],
+  "asset": {
+    "extras": {
+      "author": "bossdeff (https://sketchfab.com/bossdeff)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/marble-jewelry-case-a4bf1dc73d724d8493d81fc49ffb89b7",
+      "title": "Marble Jewelry Case"
+    },
+    "generator": "Sketchfab-14.35.0",
+    "version": "2.0"
+  },
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 403392,
+      "name": "floatBufferViews",
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 505800,
+      "byteOffset": 403392,
+      "byteStride": 8,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 505800,
+      "byteOffset": 909192,
+      "byteStride": 12,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 76656,
+      "byteOffset": 1414992,
+      "byteStride": 16,
+      "name": "floatBufferViews",
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 1491648,
+      "uri": "jewllery.bin"
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/jewelry_Box_2_baseColor.png"
+    },
+    {
+      "uri": "textures/jewelry_Box_2_metallicRoughness.png"
+    },
+    {
+      "uri": "textures/jewelry_Box_2_normal.png"
+    },
+    {
+      "uri": "textures/Pearl_Necklace_baseColor.png"
+    },
+    {
+      "uri": "textures/Pearl_Necklace_metallicRoughness.png"
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "name": "jewelry_Box_2",
+      "normalTexture": {
+        "index": 2
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 1
+        }
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Pearl_Necklace",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 3
+        },
+        "metallicRoughnessTexture": {
+          "index": 4
+        }
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Box_jewelry Box 2_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 1,
+            "POSITION": 0,
+            "TANGENT": 2,
+            "TEXCOORD_0": 3,
+            "TEXCOORD_1": 4,
+            "TEXCOORD_2": 5
+          },
+          "indices": 6,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "Lid_jewelry Box 2_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 8,
+            "POSITION": 7,
+            "TANGENT": 9,
+            "TEXCOORD_0": 10,
+            "TEXCOORD_1": 11,
+            "TEXCOORD_2": 12
+          },
+          "indices": 13,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "Pearls_Pearl Necklace_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 15,
+            "POSITION": 14,
+            "TEXCOORD_0": 16,
+            "TEXCOORD_1": 17,
+            "TEXCOORD_2": 18
+          },
+          "indices": 19,
+          "material": 1,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "children": [
+        1
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.220446049250313e-16,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        2.220446049250313e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Sketchfab_model"
+    },
+    {
+      "children": [
+        2
+      ],
+      "matrix": [
+        0.009999999776482582,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.009999999776482582,
+        0.0,
+        0.0,
+        -0.009999999776482582,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "73551558030e42c28f90a4033f503f07.fbx"
+    },
+    {
+      "children": [
+        3,
+        5,
+        7
+      ],
+      "name": "RootNode"
+    },
+    {
+      "children": [
+        4
+      ],
+      "matrix": [
+        100.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.629206793918314e-05,
+        -99.99999999999868,
+        0.0,
+        0.0,
+        99.99999999999868,
+        -1.629206793918314e-05,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Box"
+    },
+    {
+      "mesh": 0,
+      "name": "Box_jewelry Box 2_0"
+    },
+    {
+      "children": [
+        6
+      ],
+      "matrix": [
+        100.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -83.77297172399088,
+        -54.60850857267051,
+        0.0,
+        0.0,
+        54.60850857267051,
+        -83.77297172399088,
+        0.0,
+        0.012825418263673782,
+        41.438018798828125,
+        -74.10881805419922,
+        1.0
+      ],
+      "name": "Lid"
+    },
+    {
+      "mesh": 1,
+      "name": "Lid_jewelry Box 2_0"
+    },
+    {
+      "children": [
+        8
+      ],
+      "matrix": [
+        100.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.629206793918314e-05,
+        -99.99999999999868,
+        0.0,
+        0.0,
+        99.99999999999868,
+        -1.629206793918314e-05,
+        0.0,
+        0.26231780648231506,
+        -3.896164894104004,
+        5.217087268829346,
+        1.0
+      ],
+      "name": "Pearls"
+    },
+    {
+      "mesh": 2,
+      "name": "Pearls_Pearl Necklace_0"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Sketchfab_Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    },
+    {
+      "sampler": 0,
+      "source": 4
+    }
+  ]
+}
